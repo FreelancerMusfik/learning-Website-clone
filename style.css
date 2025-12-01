@@ -1,0 +1,615 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+/* common class */
+.container{
+    margin: 0px 38px;
+    width: 1280px;
+    height: 626.016px;
+    margin: auto;
+
+}
+
+
+/* hero */
+#hero{
+    margin-bottom: 150px;
+    background-color: #E2E8F0;
+    background-image: url(images/hero-bg-image.webp);
+    background-position: center;
+    
+    
+}
+#hero-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+}
+#btn-hero{
+    background-color: #392C7D;
+    width: 169.028px;
+    height: 47.9861px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 25px;
+    padding: 10px;
+}
+
+#hero-content h2{
+    font-size: 25px;
+    line-height: 37.5px;
+    font-weight: 800;
+    color: #392C7D;
+}
+
+#hero-content h2 span {
+    font-size: 25px;
+    line-height: 37.5px;
+    font-weight: 800;
+    color: #FF4667;
+}
+
+#hero-content p{
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 400;
+    width: 533.641px;
+    height: 81px;
+    margin-bottom: 20px;
+}
+#btn-loging{
+    background-color: #392C7D;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 8px;
+    width: 74.25px;
+    height: 48px;
+    border: none;
+    margin-right: 10px;
+}
+#btn-sign-up{
+    background-color: #FF4667;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 8px;
+    width: 87.6875px;
+    height: 48px;
+    border: none;
+    margin-right: 10px;   
+}
+
+#btn-shop-now{
+    background-color: #392C7D;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 8px;
+    width: 97.8125px;
+    height: 48px;
+    border: none;
+    margin-right: 10px;   
+}
+
+#btn-App{
+    background-color: #FF4667;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 8px;
+    width: 124.547px;
+    height: 48px;
+    border: none;
+    margin-right: 10px;   
+}
+
+#hero-image img {
+    width: 500px;
+
+}
+
+/* contect */
+#Contact{
+    margin-bottom: 150px;
+}
+#Contact-cart-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+
+#Contact-cart{
+    border: solid;
+    border-width: 1px;
+    border-color: black;
+    width: 300px;
+    height: 539.961px;
+    text-align: center;
+    padding: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+#Contact-cart img {
+    border-radius: 100%;
+    width: 64px;
+}
+
+#Contact-cart h2{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #392C7D;
+}
+
+#Contact-cart p{
+    font-size: 16px;
+    line-height: 24px;
+    font-family: 400;
+    color: black;
+}
+
+
+#Contact-cart-1{
+    border: solid;
+    border-width: 1px;
+    border-color: black;
+    width: 300px;
+    height: 206.426px;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+
+}
+
+#Contact-cart-1 img{
+    border-radius: 100%;
+    width: 64px;
+}
+
+#Contact-cart-1 h2{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #392C7D;
+}
+
+#Contact-cart-1 p{
+    font-size: 16px;
+    line-height: 24px;
+    font-family: 400;
+    color: black;
+
+}
+
+#Contact-cart-2{
+    border: solid;
+    border-width: 1px;
+    border-color: black;
+    width: 297.5px;
+    height: 537.461px;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-right: 1px;
+    padding-left: 1px;
+    margin-bottom: 10px;
+}
+#Contact-cart-2 h1 {
+    font-size: 20px;
+    line-height: 28px;
+    color: #392C7D;
+    font-weight: 600;
+}
+#btn-1{
+    background-color: #392C7D;
+    color: #fff;
+    text-align: center;
+    width: 290.5px;
+    height: 47.9883px;
+    border-radius: 8px;
+    border: none;
+    margin: 0px;
+}
+#btn-2{
+    background-color: #FF4667;
+    color: #fff;
+    text-align: center;
+    width: 290.5px;
+    height: 47.9883px;
+    border-radius: 8px;
+    border: none;
+    margin: 10px 0px;
+}
+#btn-3{
+    background-color: #392C7D;
+    color: #fff;
+    text-align: center;
+    width: 290.5px;
+    height: 47.9883px;
+    border-radius: 8px;
+    border: none;
+    margin: 0px;
+}
+
+#Contact-cart-2 img{
+    width: 290px;
+    height: 298px;
+}
+
+
+/* Courses */
+
+#Courses{
+    background-color: #FBDFDB;
+    background-image: url(images/hero-bg-image.webp);
+     margin-bottom: 0px;
+     height: 3001.22px;
+     background-repeat: no-repeat;
+}
+
+.heading{
+    padding-top: 100px;
+    text-align: center;
+}
+.heading h2{
+    font-size: 36px;
+    line-height: 40px;
+    color: #392C7D;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.heading p{
+    font-size: 20px;
+    line-height: 24px;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+#course-cart-box{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+#course-cart{
+    width: 407px;
+    height: 589px;
+    border-radius: 8px;
+    background-color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 20px;
+}
+
+#course-cart-1{
+    width: 407px;
+    height: 443px;
+    border-radius: 8px;
+    background-color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+#course-cart-2{
+    width: 407px;
+    height: 465px;
+    border-radius: 8px;
+    background-color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 20px;
+}
+
+#course-cart-3{
+    width: 407px;
+    height: 456px;
+    border-radius: 8px;
+    background-color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 20px;
+}
+
+
+#course-cart-img img{
+    width: 373px;
+    height:  373px;
+    border-radius: 10px;
+
+}
+
+
+#course-cart-content{
+    margin-top: 25px;
+}
+
+#course-cart-content h2{
+    font-size: 25px;
+    line-height: 28px;
+    color: #371F29;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#cart-d{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    width: 341.312px;
+    height: 24px;
+    margin-bottom: 10px;
+}
+
+
+#cart-d-content{
+    justify-content: center;
+}
+
+#cart-d-content img{
+    width: 20px;
+    height: 24px;
+}
+
+
+#cart-d-content button{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #371F29;
+    background-color: #fff;
+    border: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+#btn{
+    width: 341.312px;
+    height: 48px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 14px;
+    border-radius: 8px;
+    border: none;
+    color: #fff;
+    background-color: #392C7D;
+}
+
+
+#course-cart-img-1 img{
+    width: 373px;
+    height:  233px;
+    border-radius: 10px;
+}
+
+#course-cart-img-2 img{
+    width: 373px;
+    height: 248px;
+    border-radius: 10px;
+}
+
+
+#course-cart-img-3 img{
+    width: 373px;
+    height:  233px;
+    border-radius: 10px;
+}
+
+
+#course-cart-img-4 img{
+    width: 373px;
+    height:  133px;
+    border-radius: 10px;
+}
+
+
+#course-cart-img-5 img{
+    width: 373px;
+    height:  187px;
+    border-radius: 10px;
+}
+
+#course-cart-img-6 img{
+    width: 373px;
+    height:  252px;
+    border-radius: 10px;
+}
+
+#course-cart-img-7 img{
+    width: 373px;
+    height:  244px;
+    border-radius: 10px;
+}
+
+
+#course-cart-img-8 img{
+    width: 373px;
+    height:  196px;
+    border-radius: 10px;
+}
+
+#course-cart-img-9 img{
+    width: 373px;
+    height:  249px;
+    border-radius: 10px;
+}
+
+#course-cart-img-10 img{
+    width: 373px;
+    height:  241px;
+    border-radius: 10px;
+}
+
+
+/* discription */
+
+
+#Discription{
+    margin-top: 70px;
+}
+
+#Discription-container  {
+    margin: 12px 38px;
+    width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#Discription-container h2{
+    text-align: center;
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 700;
+    color: #392C7D;
+    margin-bottom: 20px;
+
+}
+
+#Discription-container p{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #392C7D;
+    margin-bottom: 40px;
+}
+
+
+#Footer{
+    background-color: #28274D;
+}
+ #Footer-container{
+    margin: 0px 38px;
+    width: 1280px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: auto;
+    margin-right: auto;
+ }
+
+#footer-logo-box{
+    width: 320px;
+    height: 458px;
+    padding: 20px 5px;
+    gap: 10px;
+}
+
+
+#footer-logo-box-0-1{
+    width: 309.75px;
+    height: 234.875px;
+}
+#footer-logo-box-under{
+    width: 309.75px;
+    height: 140px;
+    padding: 0px;
+    
+}
+
+#footer-logo-box-0-1 img{
+    width: 150px;
+    height: 80px;
+}
+
+#footer-logo-box-0-1 p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #fff;
+    padding-top: 10px;
+}
+
+
+#footer-logo-box-under img{
+    width: 310px;
+    height: 150px;
+    text-align: center;
+}
+
+
+#footer-logo-box-0-1 h3{
+    font-size: 18px;
+    line-height: 27px;
+    color: #fff;
+    font-weight: 500;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+#footer-logo-box-0-1 a{
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 30px;
+    font-weight: 400;
+    color: #fff;
+    margin-top: 20px;
+    
+}
+
+
+#footer-logo-box-under a{
+    width: 35px;
+    height: 35px;
+    border: solid;
+    border-color: #fff;
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-width: 2px;
+    padding-top: 10px;
+    color: #fff;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+#certificate-box{
+    text-align: center;
+}
+
+#certificate-box h3{
+    color: #fff;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+#certificate-box img{
+    width: 300px;
+    height: 211px;
+}
+
+
+#p-footer{
+    background-color: #FF4667;
+    width: 100%;
+}
+
+#p-footer p{
+    font-size: 16px;
+    line-height: 24px;
+    color: #fff;
+    font-weight: 400;
+    text-align: center;
+}
